@@ -1,0 +1,40 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/landing-e2e"
+    },
+    {
+      "path": "./apps/landing"
+    },
+    {
+      "path": "./libs/theme"
+    },
+    {
+      "path": "./libs/types"
+    },
+    {
+      "path": "./libs/utils"
+    },
+    {
+      "path": "./libs/validators"
+    },
+    {
+      "path": "./libs/i18n"
+    },
+    {
+      "path": "./libs/services"
+    },
+    {
+      "path": "./libs/ui"
+    },
+    {
+      "path": "./apps/agents"
+    },
+    {
+      "path": "./apps/soul"
+    }
+  ]
+}

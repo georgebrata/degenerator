@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://generators4ai.com/sitemap.xml

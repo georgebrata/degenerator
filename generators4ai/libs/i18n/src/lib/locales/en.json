@@ -1,0 +1,118 @@
+{
+  "landing": {
+    "nav": {
+      "agents": "Agents",
+      "soul": "Soul",
+      "about": "About",
+      "pricing": "Pricing",
+      "contact": "Contact"
+    },
+    "hero": {
+      "title": "Generate AI Agents from Your Code",
+      "subtitle": "Transform your repositories and social content into intelligent documentation",
+      "tryAgents": "Try Agents",
+      "trySoul": "Try Soul"
+    },
+    "features": {
+      "title": "Powerful AI-Driven Analysis",
+      "agentsTitle": "Code Analysis Agents",
+      "agentsDescription": "Transform your GitHub/GitLab repositories into comprehensive documentation with AI-powered insights",
+      "soulTitle": "Digital Soul Generation",
+      "soulDescription": "Analyze your social media presence to create a digital representation of your personality and communication style",
+      "aiPoweredTitle": "AI-Powered Intelligence",
+      "aiPoweredDescription": "Leverage Google Gemini AI for deep analysis and intelligent content generation"
+    },
+    "cta": {
+      "title": "Ready to Get Started?",
+      "subtitle": "Transform your code and content today with AI-powered analysis",
+      "button": "Start Free Trial"
+    },
+    "agents": {
+      "title": "Code Analysis Agents",
+      "subtitle": "Transform your repositories into intelligent documentation",
+      "getStarted": "Get Started",
+      "howItWorks": "How It Works",
+      "step1Title": "Connect Repository",
+      "step1Description": "Link your GitHub or GitLab repository securely",
+      "step2Title": "AI Analysis",
+      "step2Description": "Our AI analyzes your codebase structure, patterns, and documentation",
+      "step3Title": "Download agents.md",
+      "step3Description": "Get a comprehensive markdown file with AI-generated insights"
+    },
+    "soul": {
+      "title": "Digital Soul Generation",
+      "subtitle": "Discover your digital personality through AI analysis",
+      "getStarted": "Get Started",
+      "howItWorks": "How It Works",
+      "step1Title": "Connect Accounts",
+      "step1Description": "Link your Twitter, LinkedIn, and Instagram accounts",
+      "step2Title": "AI Analysis",
+      "step2Description": "Our AI analyzes your posts, engagement, and communication patterns",
+      "step3Title": "Download soul.md",
+      "step3Description": "Get a detailed personality profile and insights"
+    },
+    "about": {
+      "title": "About Generators4AI",
+      "mission": "Our mission is to democratize AI-powered documentation and personality analysis, making it accessible to developers and creators worldwide.",
+      "vision": "We envision a future where AI assists in understanding both code and human communication, bridging the gap between technical and social intelligence.",
+      "teamTitle": "Our Team",
+      "teamDescription": "We're a passionate team of AI researchers, developers, and designers committed to building the future of intelligent documentation."
+    },
+    "pricing": {
+      "title": "Simple, Transparent Pricing",
+      "subtitle": "Choose the plan that's right for you",
+      "freePlan": "Free",
+      "freeDescription": "Perfect for trying out our platform",
+      "proPlan": "Pro",
+      "proDescription": "Best for professionals and teams",
+      "enterprisePlan": "Enterprise",
+      "enterpriseDescription": "Custom solutions for organizations",
+      "popular": "Most Popular",
+      "custom": "Custom",
+      "feature1": "5 analyses per month",
+      "feature2": "Basic AI insights",
+      "feature3": "Markdown export",
+      "feature4": "Unlimited analyses",
+      "feature5": "Advanced AI insights",
+      "feature6": "Priority support",
+      "getStarted": "Get Started",
+      "contactUs": "Contact Us"
+    },
+    "contact": {
+      "title": "Get in Touch",
+      "subtitle": "We'd love to hear from you",
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send Message",
+      "successMessage": "Thank you for your message! We'll get back to you soon.",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone",
+      "locationLabel": "Location"
+    },
+    "footer": {
+      "product": "Product",
+      "company": "Company",
+      "legal": "Legal",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    }
+  },
+  "agents": {
+    "selectRepo": "Select a repository",
+    "analyzing": "Analyzing your code...",
+    "dashboardTitle": "Agents Dashboard"
+  },
+  "soul": {
+    "connectAccounts": "Connect your social media",
+    "analyzing": "Analyzing your personality...",
+    "dashboardTitle": "Soul Dashboard"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred. Please try again.",
+    "submit": "Submit",
+    "cancel": "Cancel"
+  }
+}
